@@ -3,7 +3,15 @@
 
 > **Note**: This project is heavily inspired by and a spiritual successor to [steipete/CodexBar](https://github.com/steipete/CodexBar).
 
+<p align="center">
+  <img src="media/icon.png" width="128" alt="ClaudeBar Icon" />
+</p>
+
 A minimal macOS menu bar application to monitor your [Claude Code](https://docs.anthropic.com/en/docs/agents-and-tools/claude-code/overview) token usage and session limits.
+
+<p align="center">
+  <img src="media/screenshot.png" width="600" alt="ClaudeBar Screenshot" />
+</p>
 
 ## Features
 
